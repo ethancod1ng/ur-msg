@@ -20,6 +20,27 @@
       "room": "2-26-4号棟614号室",
       "room_id": "226040614",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226040614"
+    },
+    {
+      "access": "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分",
+      "building": "竹の塚第二",
+      "building_id": "20_1310",
+      "city": "足立区",
+      "common_fee": "共益費：4,800円",
+      "commute_access_minutes": 12,
+      "commute_minutes": 45,
+      "commute_station": "竹ノ塚",
+      "commute_train_minutes": 33,
+      "commute_transfers": 1,
+      "floor": "3階",
+      "floor_space": "41㎡",
+      "key": "20_1310:000006305",
+      "layout": "2DK",
+      "rent": "86,300円",
+      "rent_yen": 86300,
+      "room": "6号棟305号室",
+      "room_id": "000006305",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000006305"
     }
   ],
   "version": 1
