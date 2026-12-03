@@ -20,27 +20,6 @@
       "room": "2-26-4号棟614号室",
       "room_id": "226040614",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=226040614"
-    },
-    {
-      "access": "都営新宿線「東大島」駅 徒歩9分 / / JR総武線・東武亀戸線「亀戸」駅バス11分 徒歩6分",
-      "building": "大島七丁目",
-      "building_id": "20_2500",
-      "city": "江東区",
-      "common_fee": "共益費：4,400円",
-      "commute_access_minutes": 9,
-      "commute_minutes": 38,
-      "commute_station": "東大島",
-      "commute_train_minutes": 29,
-      "commute_transfers": 2,
-      "floor": "10階",
-      "floor_space": "33㎡",
-      "key": "20_2500:000001031",
-      "layout": "1DK",
-      "rent": "81,900円",
-      "rent_yen": 81900,
-      "room": "1031号室",
-      "room_id": "000001031",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2500_room.html?JKSS=000001031"
     }
   ],
   "version": 1
