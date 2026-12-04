@@ -1,47 +1,4 @@
 {
-  "vacancies": [
-    {
-      "access": "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分 / / 東京メトロ南北線「王子」駅バス7分 徒歩2～6分",
-      "building": "豊島五丁目",
-      "building_id": "20_2320",
-      "city": "北区",
-      "common_fee": "共益費：3,300円",
-      "commute_access_minutes": 13,
-      "commute_minutes": 44,
-      "commute_station": "王子",
-      "commute_train_minutes": 31,
-      "commute_transfers": 1,
-      "floor": "12階",
-      "floor_space": "48㎡",
-      "key": "20_2320:000051211",
-      "layout": "1LDK",
-      "rent": "93,100円",
-      "rent_yen": 93100,
-      "room": "5号棟1211号室",
-      "room_id": "000051211",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000051211"
-    },
-    {
-      "access": "都営新宿線「篠崎」駅 徒歩17～19分 / / 都営新宿線「篠崎」駅バス5分 徒歩2～3分 / / JR総武線「小岩」駅バス24分 徒歩2～3分",
-      "building": "エステート篠崎（下篠崎町）",
-      "building_id": "20_2770",
-      "city": "江戸川区",
-      "common_fee": "共益費：4,900円",
-      "commute_access_minutes": 8,
-      "commute_minutes": 47,
-      "commute_station": "篠崎",
-      "commute_train_minutes": 39,
-      "commute_transfers": 2,
-      "floor": "1階",
-      "floor_space": "48㎡",
-      "key": "20_2770:000030107",
-      "layout": "2DK",
-      "rent": "83,800円",
-      "rent_yen": 83800,
-      "room": "3号棟107号室",
-      "room_id": "000030107",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2770_room.html?JKSS=000030107"
-    }
-  ],
+  "vacancies": [],
   "version": 1
 }
