@@ -1,27 +1,6 @@
 {
   "vacancies": [
     {
-      "access": "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分 / / 東京メトロ南北線「王子」駅バス7分 徒歩2～6分",
-      "building": "豊島五丁目",
-      "building_id": "20_2320",
-      "city": "北区",
-      "common_fee": "共益費：3,300円",
-      "commute_access_minutes": 13,
-      "commute_minutes": 44,
-      "commute_station": "王子",
-      "commute_train_minutes": 31,
-      "commute_transfers": 1,
-      "floor": "6階",
-      "floor_space": "48㎡",
-      "key": "20_2320:000010606",
-      "layout": "1LDK",
-      "rent": "90,300円",
-      "rent_yen": 90300,
-      "room": "1号棟606号室",
-      "room_id": "000010606",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000010606"
-    },
-    {
       "access": "都営三田線「高島平」駅 徒歩2～11分 / / 都営三田線「新高島平」駅 徒歩4～22分",
       "building": "高島平",
       "building_id": "20_2250",
@@ -41,27 +20,6 @@
       "room": "2-33-7号棟240号室",
       "room_id": "233070240",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233070240"
-    },
-    {
-      "access": "都営新宿線「西大島」駅 徒歩5～10分 / / JR総武線・東武亀戸線「亀戸」駅バス4～6分 徒歩2～6分 / / 都営新宿線「大島」駅 徒歩7～12分",
-      "building": "大島四丁目",
-      "building_id": "20_1780",
-      "city": "江東区",
-      "common_fee": "共益費：3,900円",
-      "commute_access_minutes": 12,
-      "commute_minutes": 35,
-      "commute_station": "亀戸",
-      "commute_train_minutes": 23,
-      "commute_transfers": 1,
-      "floor": "2階",
-      "floor_space": "48㎡",
-      "key": "20_1780:000020212",
-      "layout": "2LDK",
-      "rent": "94,000円",
-      "rent_yen": 94000,
-      "room": "2号棟212号室",
-      "room_id": "000020212",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1780_room.html?JKSS=000020212"
     },
     {
       "access": "JR中央線「武蔵境」駅 徒歩20～22分 またはバス5分 徒歩1～4分 / / JR中央線「三鷹」駅バス10分 徒歩1～4分 / / 西武新宿線「田無」駅バス4分 徒歩2～5分",
