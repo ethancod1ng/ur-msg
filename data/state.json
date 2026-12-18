@@ -1,27 +1,6 @@
 {
   "vacancies": [
     {
-      "access": "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分 / / 東京メトロ南北線「王子」駅バス7分 徒歩2～6分",
-      "building": "豊島五丁目",
-      "building_id": "20_2320",
-      "city": "北区",
-      "common_fee": "共益費：3,300円",
-      "commute_access_minutes": 13,
-      "commute_minutes": 44,
-      "commute_station": "王子",
-      "commute_train_minutes": 31,
-      "commute_transfers": 1,
-      "floor": "5階",
-      "floor_space": "48㎡",
-      "key": "20_2320:000050503",
-      "layout": "2DK",
-      "rent": "91,600円",
-      "rent_yen": 91600,
-      "room": "5号棟503号室",
-      "room_id": "000050503",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000050503"
-    },
-    {
       "access": "都営三田線「高島平」駅 徒歩2～11分 / / 都営三田線「新高島平」駅 徒歩4～22分",
       "building": "高島平",
       "building_id": "20_2250",
@@ -62,27 +41,6 @@
       "room": "2-33-2号棟318号室",
       "room_id": "233020318",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
-    },
-    {
-      "access": "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分 / / 東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分 / / JR常磐線「北千住」駅バス16～18分 徒歩1～5分",
-      "building": "竹の塚第一",
-      "building_id": "20_1300",
-      "city": "足立区",
-      "common_fee": "共益費：3,500円",
-      "commute_access_minutes": 23,
-      "commute_minutes": 40,
-      "commute_station": "北千住",
-      "commute_train_minutes": 17,
-      "commute_transfers": 0,
-      "floor": "1階",
-      "floor_space": "39㎡",
-      "key": "20_1300:000015103",
-      "layout": "2DK",
-      "rent": "80,500円",
-      "rent_yen": 80500,
-      "room": "15号棟103号室",
-      "room_id": "000015103",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000015103"
     }
   ],
   "version": 1
