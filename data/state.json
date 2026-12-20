@@ -43,6 +43,27 @@
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
     },
     {
+      "access": "都営新宿線「一之江」駅 徒歩14分 / / JR総武線「新小岩」駅バス19分 徒歩3分 / / 東京メトロ東西線「葛西」駅バス14分 徒歩3分",
+      "building": "エステート一之江（エステート松江）",
+      "building_id": "20_3800",
+      "city": "江戸川区",
+      "common_fee": "共益費：5,000円",
+      "commute_access_minutes": 17,
+      "commute_minutes": 31,
+      "commute_station": "葛西",
+      "commute_train_minutes": 14,
+      "commute_transfers": 0,
+      "floor": "2階",
+      "floor_space": "41㎡",
+      "key": "20_3800:000010214",
+      "layout": "1DK",
+      "rent": "84,900円",
+      "rent_yen": 84900,
+      "room": "1号棟214号室",
+      "room_id": "000010214",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_3800_room.html?JKSS=000010214"
+    },
+    {
       "access": "東武伊勢崎線「竹ノ塚」駅 徒歩11～16分 / / 東武伊勢崎線「竹ノ塚」駅バス2～3分 徒歩2～7分 / / JR常磐線「北千住」駅バス16～18分 徒歩1～5分",
       "building": "竹の塚第一",
       "building_id": "20_1300",
@@ -62,6 +83,27 @@
       "room": "12号棟206号室",
       "room_id": "000012206",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000012206"
+    },
+    {
+      "access": "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分",
+      "building": "竹の塚第二",
+      "building_id": "20_1310",
+      "city": "足立区",
+      "common_fee": "共益費：4,800円",
+      "commute_access_minutes": 12,
+      "commute_minutes": 45,
+      "commute_station": "竹ノ塚",
+      "commute_train_minutes": 33,
+      "commute_transfers": 1,
+      "floor": "4階",
+      "floor_space": "41㎡",
+      "key": "20_1310:000020401",
+      "layout": "2DK",
+      "rent": "86,300円",
+      "rent_yen": 86300,
+      "room": "20号棟401号室",
+      "room_id": "000020401",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000020401"
     }
   ],
   "version": 1
