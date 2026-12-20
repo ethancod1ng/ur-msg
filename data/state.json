@@ -11,15 +11,15 @@
       "commute_station": "高島平",
       "commute_train_minutes": 42,
       "commute_transfers": 1,
-      "floor": "11階",
+      "floor": "3階",
       "floor_space": "33㎡",
-      "key": "20_2250:228041115",
+      "key": "20_2250:233020318",
       "layout": "1DK",
-      "rent": "69,100円",
-      "rent_yen": 69100,
-      "room": "2-28-4号棟1115号室",
-      "room_id": "228041115",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041115"
+      "rent": "74,100円",
+      "rent_yen": 74100,
+      "room": "2-33-2号棟318号室",
+      "room_id": "233020318",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
     },
     {
       "access": "都営三田線「高島平」駅 徒歩2～11分 / / 都営三田線「新高島平」駅 徒歩4～22分",
@@ -32,15 +32,15 @@
       "commute_station": "高島平",
       "commute_train_minutes": 42,
       "commute_transfers": 1,
-      "floor": "3階",
+      "floor": "6階",
       "floor_space": "33㎡",
-      "key": "20_2250:233020318",
+      "key": "20_2250:233020618",
       "layout": "1DK",
-      "rent": "74,100円",
-      "rent_yen": 74100,
-      "room": "2-33-2号棟318号室",
-      "room_id": "233020318",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020318"
+      "rent": "74,600円",
+      "rent_yen": 74600,
+      "room": "2-33-2号棟618号室",
+      "room_id": "233020618",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=233020618"
     },
     {
       "access": "都営新宿線「一之江」駅 徒歩14分 / / JR総武線「新小岩」駅バス19分 徒歩3分 / / 東京メトロ東西線「葛西」駅バス14分 徒歩3分",
@@ -83,27 +83,6 @@
       "room": "12号棟206号室",
       "room_id": "000012206",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1300_room.html?JKSS=000012206"
-    },
-    {
-      "access": "東武伊勢崎線「竹ノ塚」駅 徒歩6～12分",
-      "building": "竹の塚第二",
-      "building_id": "20_1310",
-      "city": "足立区",
-      "common_fee": "共益費：4,800円",
-      "commute_access_minutes": 12,
-      "commute_minutes": 45,
-      "commute_station": "竹ノ塚",
-      "commute_train_minutes": 33,
-      "commute_transfers": 1,
-      "floor": "4階",
-      "floor_space": "41㎡",
-      "key": "20_1310:000020401",
-      "layout": "2DK",
-      "rent": "86,300円",
-      "rent_yen": 86300,
-      "room": "20号棟401号室",
-      "room_id": "000020401",
-      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1310_room.html?JKSS=000020401"
     }
   ],
   "version": 1
