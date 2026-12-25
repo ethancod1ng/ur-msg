@@ -1,6 +1,27 @@
 {
   "vacancies": [
     {
+      "access": "JR京浜東北・根岸線「王子」駅バス7分 徒歩2～6分 / / 東京メトロ南北線「王子」駅バス7分 徒歩2～6分",
+      "building": "豊島五丁目",
+      "building_id": "20_2320",
+      "city": "北区",
+      "common_fee": "共益費：3,300円",
+      "commute_access_minutes": 13,
+      "commute_minutes": 44,
+      "commute_station": "王子",
+      "commute_train_minutes": 31,
+      "commute_transfers": 1,
+      "floor": "11階",
+      "floor_space": "48㎡",
+      "key": "20_2320:000011138",
+      "layout": "2DK",
+      "rent": "93,500円",
+      "rent_yen": 93500,
+      "room": "1号棟1138号室",
+      "room_id": "000011138",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2320_room.html?JKSS=000011138"
+    },
+    {
       "access": "都営三田線「高島平」駅 徒歩2～11分 / / 都営三田線「新高島平」駅 徒歩4～22分",
       "building": "高島平",
       "building_id": "20_2250",
@@ -20,6 +41,27 @@
       "room": "2-28-4号棟520号室",
       "room_id": "228040520",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228040520"
+    },
+    {
+      "access": "都営三田線「高島平」駅 徒歩2～11分 / / 都営三田線「新高島平」駅 徒歩4～22分",
+      "building": "高島平",
+      "building_id": "20_2250",
+      "city": "板橋区",
+      "common_fee": "共益費：4,200円",
+      "commute_access_minutes": 11,
+      "commute_minutes": 53,
+      "commute_station": "高島平",
+      "commute_train_minutes": 42,
+      "commute_transfers": 1,
+      "floor": "11階",
+      "floor_space": "33㎡",
+      "key": "20_2250:228041112",
+      "layout": "1DK",
+      "rent": "69,500円",
+      "rent_yen": 69500,
+      "room": "2-28-4号棟1112号室",
+      "room_id": "228041112",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_2250_room.html?JKSS=228041112"
     },
     {
       "access": "都営三田線「高島平」駅 徒歩2～11分 / / 都営三田線「新高島平」駅 徒歩4～22分",
@@ -104,6 +146,27 @@
       "room": "4号棟401号室",
       "room_id": "000004401",
       "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1600_room.html?JKSS=000004401"
+    },
+    {
+      "access": "東武伊勢崎線「竹ノ塚」駅バス9～15分 徒歩2～8分 / / 東武伊勢崎線「谷塚」駅 徒歩17～24分",
+      "building": "花畑",
+      "building_id": "20_1170",
+      "city": "足立区",
+      "common_fee": "共益費：4,500円",
+      "commute_access_minutes": 23,
+      "commute_minutes": 56,
+      "commute_station": "竹ノ塚",
+      "commute_train_minutes": 33,
+      "commute_transfers": 1,
+      "floor": "4階",
+      "floor_space": "37㎡",
+      "key": "20_1170:000074403",
+      "layout": "2DK",
+      "rent": "58,200円",
+      "rent_yen": 58200,
+      "room": "74号棟403号室",
+      "room_id": "000074403",
+      "url": "https://www.ur-net.go.jp/chintai/kanto/tokyo/20_1170_room.html?JKSS=000074403"
     }
   ],
   "version": 1
